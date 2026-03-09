@@ -1,0 +1,14 @@
+{
+  "dialog_title": "Welcome User",
+  "message": "Naye updates aa gaye hain, niche diye gaye links par click karein.",
+  "main_button_label": "Open Links",
+  "exit_button_label": "Exit",
+  "button_1": {
+    "label": "Link 1",
+    "url": "https://t.me/SagarTech99"
+  },
+  "button_2": {
+    "label": "Link 2",
+    "url": "https://t.me/modapptech"
+  }
+}
